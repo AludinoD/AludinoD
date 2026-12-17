@@ -12,7 +12,7 @@
 
 I'm a Filipino college student taking **Creative Computing** and exploring the world of **Technology**, **Development**, and **Design**. I aspire to be a Front-End Web Developer someday. I work on personal projects from time to time for fun.
 
-🔭 &nbsp;I'm currently working on **Litrato | An Online Photobooth**  
+🔭 &nbsp;I'm currently working on **Litrato | An Online Photobooth** & **Waypoint | A Travel Journal**
 ⚡ &nbsp;Fun fact: **I just code whenever**
 
 ### 🛠️ Tech Stack
